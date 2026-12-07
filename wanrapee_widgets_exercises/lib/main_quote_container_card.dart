@@ -3,6 +3,25 @@
 //วันรพี ไชยคำ
 //673040629-1
 //Date: 07/12/2026
+
+// ============================================
+// AI HELP NOTE
+// Used AI? Yes
+// Where I got stuck / what I wanted to check:
+// I was unsure how to use Container, margin,
+// padding, and BoxDecoration correctly.
+// I also had problems positioning the author's name.
+//
+// What I asked the AI:
+// I asked for help understanding Container properties
+// and adjusting the layout.
+//
+// What I learned or changed:
+// I learned the difference between margin and padding,
+// how to use BoxDecoration, Border.all, and
+// BorderRadius.circular to style a Container.
+// ============================================
+
 import 'package:flutter/material.dart';
 
 void main() {

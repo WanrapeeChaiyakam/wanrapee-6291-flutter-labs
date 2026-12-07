@@ -2,6 +2,23 @@
 // วันรพี ไชยคำ
 // 673040629-1
 
+
+// ============================================
+// AI HELP NOTE
+// Used AI? Yes
+// Where I got stuck / what I wanted to check:
+// I wanted to understand the widget layout and
+// how to display the quote image and author's name.
+//
+// What I asked the AI:
+// I asked for help checking the widget structure
+// and fixing problems in my code.
+//
+// What I learned or changed:
+// I learned how to use Column, Row, Image.asset,
+// and Text to create a quote card layout.
+// ============================================
+
 import 'package:flutter/material.dart';
 
 void main() {
