@@ -60,6 +60,14 @@ flutter:
 
   assets:
     - assets/images/favorite_quote.jpg
+  
+  fonts:
+    - family: Prompt
+      fonts:
+        - asset: fonts/Prompt-Regular.ttf
+        - asset: fonts/Prompt-Bold.ttf
+          weight: 700
+      
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
